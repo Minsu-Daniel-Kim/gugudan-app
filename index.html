@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>구구단 마스터 🎮</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 구구단 마스터</h1>
+        
+        <div class="tabs">
+            <button class="tab active" data-tab="learn">📖 학습</button>
+            <button class="tab" data-tab="quiz">🎯 퀴즈</button>
+        </div>
+
+        <!-- 학습 모드 -->
+        <div id="learn" class="tab-content active">
+            <div class="dan-selector">
+                <label>몇 단을 볼까요?</label>
+                <div class="dan-buttons">
+                    <button class="dan-btn" data-dan="2">2단</button>
+                    <button class="dan-btn" data-dan="3">3단</button>
+                    <button class="dan-btn" data-dan="4">4단</button>
+                    <button class="dan-btn" data-dan="5">5단</button>
+                    <button class="dan-btn" data-dan="6">6단</button>
+                    <button class="dan-btn" data-dan="7">7단</button>
+                    <button class="dan-btn" data-dan="8">8단</button>
+                    <button class="dan-btn" data-dan="9">9단</button>
+                    <button class="dan-btn all" data-dan="all">전체</button>
+                </div>
+            </div>
+            <div id="table-display" class="table-display"></div>
+        </div>
+
+        <!-- 퀴즈 모드 -->
+        <div id="quiz" class="tab-content">
+            <div class="quiz-area">
+                <div class="score">점수: <span id="score">0</span> / <span id="total">0</span></div>
+                <div class="streak">🔥 연속 정답: <span id="streak">0</span></div>
+                
+                <div id="question" class="question">시작 버튼을 눌러주세요!</div>
+                
+                <input type="number" id="answer" class="answer-input" placeholder="정답 입력" disabled>
+                
+                <div class="quiz-buttons">
+                    <button id="start-btn" class="btn primary">🚀 시작</button>
+                    <button id="submit-btn" class="btn success" disabled>확인</button>
+                </div>
+                
+                <div id="feedback" class="feedback"></div>
+            </div>
+        </div>
+
+        <footer>
+            Made with 🏐 by Wilson
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
